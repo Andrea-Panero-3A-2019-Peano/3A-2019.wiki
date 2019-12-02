@@ -25,7 +25,8 @@ do
 echo $nome
 
 done
-----------------------------------------------------------------------------------------------------------------------
+
+
 ### _**Shell**_
 la shell è un programma che viene chiamato interprete di comandi e mi da la possibilità di interagire con i comandi;
 ci sono tre flussi (dei dati che possono essere d'ingresso o di uscita)
