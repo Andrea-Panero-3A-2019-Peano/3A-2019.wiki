@@ -31,6 +31,7 @@ done
 la shell è un programma che viene chiamato interprete di comandi e mi da la possibilità di interagire con i comandi;
 ci sono tre flussi (dei dati che possono essere d'ingresso o di uscita)
 1) Standard IN (tastiera) 
+![](https://www.logitechg.com/content/dam/gaming/en/products/pro-kbd/pro-keyboard-hero-1.png.imgw.2000.2000.png)
 2) Standard OUT (schermo)
 3) Standard ERROR (schermo)
 nome.sh è un comando che va a visualizzare se un comando è interno o esterno, se è interno lo esegue 
