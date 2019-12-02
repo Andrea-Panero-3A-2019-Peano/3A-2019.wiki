@@ -33,7 +33,7 @@ ci sono tre flussi (dei dati che possono essere d'ingresso o di uscita)
 1) Standard IN (tastiera) 
 ![](https://www.logitechg.com/content/dam/gaming/en/products/pro-kbd/pro-keyboard-hero-1.png.imgw.2000.2000.png)
 2) Standard OUT (schermo)
-https://shop.akinformatica.it/images/catalog/large/4719072577476_LRG.jpg
+![](https://shop.akinformatica.it/images/catalog/large/4719072577476_LRG.jpg)
 3) Standard ERROR (schermo)
 nome.sh è un comando che va a visualizzare se un comando è interno o esterno, se è interno lo esegue 
 XWR XWR XWR sono i permessi che puo avere un file 
