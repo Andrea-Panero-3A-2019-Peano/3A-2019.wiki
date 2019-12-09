@@ -52,3 +52,5 @@ nc -l -p (es.1234) per chi crea la porta del (server)
  
 nc (Ip) (porta) per chi deve accedere al (client) 
 
+Porta=Serve per identificare un tipo di programma che gira in determinato computer
+ 
