@@ -46,7 +46,9 @@ Vari comandi possono collaborare tra di loro tramite il comando Pipe
 my-script.sh: se a questo file do il permesso ''x'' può essere eseguito come un comando  
 chmod+X my-script 
 
-ifconfig indirizzo del computer ip(Internet Protocol) 
-nc -l -p (es.1234) per chi crea la porta del (server) 
+ifconfig indirizzo del computer ip(Internet Protocol)                   
+
+nc -l -p (es.1234) per chi crea la porta del (server)
+ 
 nc (Ip) (porta) per chi deve accedere al (client) 
 
